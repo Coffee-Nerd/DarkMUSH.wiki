@@ -13,7 +13,7 @@ This plugin provides a persistent visual display of your group members' status u
 * Compact mode for a more condensed view.
 
 ## Commands
-
+**NOT ALL OF THESE WILL WORK YET, JUST KEEP THAT IN MIND, BUT THEY EVENTUALLY WILL.**
 | Command       | Description                                                                  |
 |---------------|------------------------------------------------------------------------------|
 | `groupon`     | Shows the group window.                                                         |
